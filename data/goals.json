@@ -1,0 +1,44 @@
+{
+  "last_updated": "2026-04-17",
+  "goals": {
+    "opencompany_youtube": {
+      "name": "OpenCompany YouTube",
+      "platform": "youtube",
+      "youtube_handle": "@opencompanyai",
+      "target": 100000,
+      "history": [
+        { "date": "2026-03-20", "count": 0, "views": 0 },
+        { "date": "2026-04-17", "count": 425, "views": 0 }
+      ]
+    },
+    "louis_morgner_youtube": {
+      "name": "Louis Morgner YouTube",
+      "platform": "youtube",
+      "youtube_handle": "@louismorgner",
+      "target": 100000,
+      "history": [
+        { "date": "2026-02-20", "count": 1260, "views": 0 },
+        { "date": "2026-04-17", "count": 1900, "views": 0 }
+      ]
+    },
+    "chris_limberg_youtube": {
+      "name": "Chris Limberg YouTube",
+      "platform": "youtube",
+      "youtube_handle": "@cryz_yt",
+      "target": 25000,
+      "history": [
+        { "date": "2026-02-20", "count": 670, "views": 0 }
+      ]
+    },
+    "chris_limberg_instagram": {
+      "name": "Chris Limberg Instagram",
+      "platform": "instagram",
+      "instagram_handle": "chrislimbergg",
+      "target": 25000,
+      "history": [
+        { "date": "2026-02-20", "count": 1590 },
+        { "date": "2026-04-17", "count": 1800 }
+      ]
+    }
+  }
+}
