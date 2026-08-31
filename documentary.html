@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/icon.jpg">
+    <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+
+    <title>Startup Documentary — Chris Limberg</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #ffffff;
+            background: #0B0B0B;
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-bottom: 48px;
+            padding-top: 20px;
+        }
+
+        nav a {
+            color: #888;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+        nav a.active {
+            color: #ffffff;
+        }
+
+        .hero {
+            margin-bottom: 64px;
+        }
+
+        .hero h1 {
+
+            font-size: 40px;
+            font-weight: 600;
+            letter-spacing: -1px;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero .accent {
+            color: #7c3aed;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #999;
+            line-height: 1.7;
+            max-width: 560px;
+        }
+
+        .video-card {
+            margin-bottom: 64px;
+        }
+
+        .video-card .month-label {
+            font-family: 'Geist Mono', 'IBM Plex Mono', monospace;
+            font-size: 12px;
+            color: #7c3aed;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+        .video-card h2 {
+            font-size: 24px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+
+        .video-card h2 a {
+            color: #ffffff;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .video-card h2 a:hover {
+            color: #7c3aed;
+        }
+
+        .video-card .description {
+            font-size: 16px;
+            color: #888;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .video-embed {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            margin-bottom: 16px;
+            border-radius: 4px;
+            overflow: hidden;
+            background: #1a1a1a;
+        }
+
+        .video-embed iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .video-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .video-links a {
+            font-size: 13px;
+            color: #666;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .video-links a:hover {
+            color: #7c3aed;
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid #222;
+            margin: 0 0 64px 0;
+        }
+
+        footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid #333;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .footer-links li {
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-links a {
+            color: #666;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="/">home</a>
+        <a href="/blog">blog</a>
+        <a href="/goals.html">goals</a>
+        <a href="/track-record.html">beginning</a>
+        <a href="/documentary.html" class="active">documentary</a>
+    </nav>
+
+    <div class="hero">
+        <h1>Startup<br><span class="accent">Documentary</span></h1>
+        <p>We follow startup founders with cameras. How they actually build their companies, what goes wrong, and what they'd do differently.</p>
+    </div>
+
+    <div class="video-card">
+        <div class="month-label">August 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=uOjhzGWlgM0" target="_blank" rel="noopener">I Asked 5 SF Founders What Their Biggest Failure Taught Them</a></h2>
+        <p class="description">We flew to San Francisco and asked five founders the same question: what was your biggest failure, and what did it actually teach you?</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/uOjhzGWlgM0" title="I Asked 5 SF Founders What Their Biggest Failure Taught Them" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">August 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=G8Mh2m0WGUo" target="_blank" rel="noopener">I Asked 7 SF Founders What to Do in Your 20s</a></h2>
+        <p class="description">Seven founders and investors building some of the most ambitious startups in San Francisco, each asked for the one piece of advice that actually matters.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/G8Mh2m0WGUo" title="I Asked 7 SF Founders What to Do in Your 20s" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">August 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=XDKNMc7oR0I" target="_blank" rel="noopener">Inside the $4.5B Founder Who Locked 800 Builders Into One Building</a></h2>
+        <p class="description">What happens when you put 800 builders under a single roof, and the founder who made the call.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/XDKNMc7oR0I" title="Inside the $4.5B Founder Who Locked 800 Builders Into One Building" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">June 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=rwagAH96bQ8" target="_blank" rel="noopener">How to Build a Lean Startup with Steve Blank</a></h2>
+        <p class="description">A rare inside look at Steve Blank: an hour-long walk across his ranch in California and a raw conversation at his home.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/rwagAH96bQ8" title="How to Build a Lean Startup with Steve Blank" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">June 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=nbDLi1Xf05M" target="_blank" rel="noopener">Inside the AI Assistant That a16z Just Bet $55M On</a></h2>
+        <p class="description">Town in San Francisco, the personal AI assistant that learns how you work and lives across your phone, Slack, WhatsApp and browser. Co-founded by Plaid&#x27;s former CTO.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/nbDLi1Xf05M" title="Inside the AI Assistant That a16z Just Bet $55M On" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">June 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=gjrbW_w02Ko" target="_blank" rel="noopener">Inside the AI Architect That Got 40,000 Users in 48 Hours</a></h2>
+        <p class="description">Drafted in San Francisco&#x27;s South Park lets anyone design a custom home in minutes. Founder Nick Donahue went all in on software after his first company shut down.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/gjrbW_w02Ko" title="Inside the AI Architect That Got 40,000 Users in 48 Hours" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">June 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=bRdwmlY8Gj0" target="_blank" rel="noopener">This Is What 80 Days of Building a Tech Startup Looks Like</a></h2>
+        <p class="description">Eighty days of building opencompany, in one live demo session.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/bRdwmlY8Gj0" title="This Is What 80 Days of Building a Tech Startup Looks Like" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">May 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=ZNEmCWK_qck" target="_blank" rel="noopener">Inside the Startup That Raised $10M to Race Sperm</a></h2>
+        <p class="description">Sperm Racing, the world&#x27;s first competitive sport built around male fertility, co-founded by 18-year-old Eric Zhu and backed with over $10M.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/ZNEmCWK_qck" title="Inside the Startup That Raised $10M to Race Sperm" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">May 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=gvODhyByvas" target="_blank" rel="noopener">Inside the $65M AI Identity Startup a16z Backed</a></h2>
+        <p class="description">Lumos, the first Unified Access Platform, started in a Stanford classroom in 2020. Today it counts Pinterest, MongoDB and GitHub among its customers.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/gvODhyByvas" title="Inside the $65M AI Identity Startup a16z Backed" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">May 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=sbMltZC58xE" target="_blank" rel="noopener">24 Hours Before They Pitch to Investors in San Francisco</a></h2>
+        <p class="description">Seldon Labs, the first AI security accelerator in San Francisco. Twenty-four hours before the second batch pitches to investors.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/sbMltZC58xE" title="24 Hours Before They Pitch to Investors in San Francisco" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">May 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=pQFy6nXbNm0" target="_blank" rel="noopener">The Founder Bringing OpenAI, Lovable and Perplexity to One Stage</a></h2>
+        <p class="description">Andrew Blum built HumanX into the world&#x27;s most important AI conference in two years, with 6,500+ attendees.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/pQFy6nXbNm0" title="The Founder Bringing OpenAI, Lovable and Perplexity to One Stage" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">May 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=mTMivRRIwb4" target="_blank" rel="noopener">She Left Everything to Build OpenClaw for Health</a></h2>
+        <p class="description">Karina Repko on walking away from everything she had to co-found Miora.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/mTMivRRIwb4" title="She Left Everything to Build OpenClaw for Health" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">April 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=WxMKqU94S4g" target="_blank" rel="noopener">Inside the SF Startup Building Humanoid Robots for Mars</a></h2>
+        <p class="description">Sankaet Pathak, co-founder and CEO of Foundation Future Industries.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/WxMKqU94S4g" title="Inside the SF Startup Building Humanoid Robots for Mars" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">April 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=Wj9MreRJYeM" target="_blank" rel="noopener">A Private Dinner With a $1 Billion Entrepreneur in San Francisco</a></h2>
+        <p class="description">Pascal Zuta has started 15 companies and exited 9, with a total exit volume of $1 billion.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/Wj9MreRJYeM" title="A Private Dinner With a $1 Billion Entrepreneur in San Francisco" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">April 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=3Vrgsjc-r4o" target="_blank" rel="noopener">Walking Through Silicon Valley With the Founder Who Got 100M Users</a></h2>
+        <p class="description">Christof Wittig co-founded Hornet in 2011 to build a real digital home for the LGBTQ+ community. Thirteen years later: 100M users, $10M in annual revenue, and no VC money.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/3Vrgsjc-r4o" title="Walking Through Silicon Valley With the Founder Who Got 100M Users" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="video-links">
+            <a href="https://hornet.com" target="_blank" rel="noopener">hornet.com ↗</a>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">March 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=mukvHEk8egI" target="_blank" rel="noopener">From Germany to San Francisco: Building in the Most Crowded AI Space</a></h2>
+        <p class="description">How a German founder moved to San Francisco and carved out a position in the most competitive space in tech right now.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/mukvHEk8egI" title="From Germany to San Francisco: Building in the Most Crowded AI Space" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="video-links">
+            <a href="https://bepurple.ai" target="_blank" rel="noopener">bepurple.ai ↗</a>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="video-card">
+        <div class="month-label">March 2026</div>
+        <h2><a href="https://www.youtube.com/watch?v=LHhwzbQrTlM" target="_blank" rel="noopener">This AI Startup Generates Millions Per Year</a></h2>
+        <p class="description">The story behind one of the fastest-growing AI startups in Europe — and the playbook they used to scale revenue.</p>
+        <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/LHhwzbQrTlM" title="This AI Startup Generates Millions Per Year" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="video-links">
+            <a href="https://meetjamie.ai" target="_blank" rel="noopener">meetjamie.ai ↗</a>
+        </div>
+    </div>
+
+    <footer>
+        <ul class="footer-links">
+            <li>© 2026 Chris Limberg</li>
+            <li><a href="https://www.instagram.com/chrislimbergg/" target="_blank" rel="noopener">@chrislimbergg</a></li>
+            <li><a href="https://www.youtube.com/@cryz_yt" target="_blank" rel="noopener">@cryz_yt</a></li>
+            <li><a href="https://www.youtube.com/@opencompanyai" target="_blank" rel="noopener">@opencompanyai</a></li>
+            <li><a href="https://www.linkedin.com/in/chris-limberg-a1809a35b/" target="_blank" rel="noopener">linkedin</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
